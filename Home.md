@@ -11,8 +11,8 @@ Welcome to the wikitest wiki!
 <body>
     <h1>Willkommen zu meiner Gist-Seite</h1>
     <p>Dies ist eine einfache HTML-Seite, die über Gist gehostet wird.</p>
-    <img src="https://raw.githubusercontent.com/walluk/gist/blob/main/bild.jpg" alt="Mein Bild">
+    <img src="https://raw.githubusercontent.com/walluk/gist/main/bild.jpg" alt="Mein Bild">
 </body>
 </html>
 
-![Bildbeschreibung](https://raw.githubusercontent.com/walluk/gist/blob/main/bild.jpg)
+![Bildbeschreibung](https://raw.githubusercontent.com/walluk/gist/main/bild.jpg)
