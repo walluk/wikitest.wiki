@@ -15,4 +15,4 @@ Welcome to the wikitest wiki!
 </body>
 </html>
 
-![Bildbeschreibung](https://github.com/walluk/wikitest/blob/main/bild.jpg)
+![Bildbeschreibung](https://raw.githubusercontent.com/walluk/wikitest/main/bild.jpg)
