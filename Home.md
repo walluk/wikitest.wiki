@@ -1,6 +1,6 @@
 Welcome to the wikitest wiki!
 
-html
+```html
 <!DOCTYPE html>
 <html lang="de">
 <head>
