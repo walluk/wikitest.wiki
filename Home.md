@@ -1,6 +1,7 @@
-Welcome to the wikitest wiki!
+# Welcome to the wikitest wiki!
 
-html
+## HTML-Code aus Gist:
+```html
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -14,5 +15,3 @@ html
     <img src="https://raw.githubusercontent.com/walluk/wikitest/main/bild.jpg" alt="Mein Bild">
 </body>
 </html>
-
-![Bildbeschreibung](https://raw.githubusercontent.com/walluk/wikitest/main/bild.jpg)      
