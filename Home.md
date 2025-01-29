@@ -14,3 +14,5 @@ Welcome to the wikitest wiki!
     <img src="https://github.com/walluk/gist/blob/main/bild.jpg?raw=true" alt="Mein Bild">
 </body>
 </html>
+
+![Bildbeschreibung](https://github.com/walluk/gist/blob/main/bild.jpg?raw=true)
